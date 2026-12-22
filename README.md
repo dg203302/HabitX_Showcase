@@ -27,9 +27,12 @@
 ## Capturas
 
 <p align="center">
-  <img src="docs/screenshots/scrnsht1.png" alt="Captura de HabitX 1" width="30%" />
-  <img src="docs/screenshots/scrnsht2.png" alt="Captura de HabitX 2" width="30%" />
-  <img src="docs/screenshots/scrnsht3.png" alt="Captura de HabitX 3" width="30%" />
+  <img src="docs/screenshots/inicio.webp" alt="Pantalla de hábitos en escritorio" width="92%" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/estadisticas.webp" alt="Estadísticas y mapa de calor en escritorio" width="68%" />
+  &nbsp;
+  <img src="docs/screenshots/estadisticas-movil.webp" alt="Estadísticas en el celular" width="24%" />
 </p>
 
 ## Stack
